@@ -1,0 +1,11 @@
+{
+    "id": 2,
+    "name": "dirt",
+    "isSolid": true,
+    "isTransparent": false,
+    "isBreakable": true,
+    "isGravityAffected": false,
+    "textures": {
+        "all": "dirt"
+    }
+}

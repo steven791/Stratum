@@ -1,0 +1,11 @@
+{
+    "id": 3,
+    "name": "stone",
+    "isSolid": true,
+    "isTransparent": false,
+    "isBreakable": true,
+    "isGravityAffected": false,
+    "textures": {
+        "all": "stone"
+    }
+}

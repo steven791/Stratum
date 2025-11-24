@@ -1,0 +1,11 @@
+{
+  "id": 0,
+  "name": "air",
+  "isSolid": false,
+  "isTransparent": true,
+  "isBreakable": false,
+  "isGravityAffected": false,
+  "textures": {
+    "all": ""
+  }
+}

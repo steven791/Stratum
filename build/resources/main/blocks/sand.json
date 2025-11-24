@@ -1,0 +1,11 @@
+{
+    "id": 4,
+    "name": "sand",
+    "isSolid": true,
+    "isTransparent": false,
+    "isBreakable": true,
+    "isGravityAffected": true,
+    "textures": {
+        "all": "sand"
+    }
+}

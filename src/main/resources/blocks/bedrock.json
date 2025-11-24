@@ -1,0 +1,11 @@
+{
+    "id": 5,
+    "name": "bedrock",
+    "isSolid": true,
+    "isTransparent": false,
+    "isBreakable": false,
+    "isGravityAffected": false,
+    "textures": {
+        "all": "bedrock"
+    }
+}

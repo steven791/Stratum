@@ -1,0 +1,13 @@
+{
+    "id": 1,
+    "name": "grass",
+    "isSolid": true,
+    "isTransparent": false,
+    "isBreakable": true,
+    "isGravityAffected": false,
+    "textures": {
+        "top": "grass_top",
+        "side": "grass_block",
+        "bottom": "dirt"
+    }
+}
